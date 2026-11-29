@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "updatedAt": "2026-11-29T19:35:32",
-  "lastDailyUpdate": "2026-11-29T19:35:32",
-  "lastAfterRaceUpdate": "2026-11-29T19:35:32",
+  "updatedAt": "2026-11-29T23:35:10",
+  "lastDailyUpdate": "2026-11-29T23:35:10",
+  "lastAfterRaceUpdate": "2026-11-29T23:35:10",
   "sources": {
     "jockey_trainer_combo": 28,
     "season_local_rows": 21475,
@@ -28,8 +28,8 @@
     },
     "sectional_races": 1734,
     "sectional_through": "2026-11-25",
-    "daily_new_result_rows": 141,
-    "daily_trial_rows_merged": 287,
+    "daily_new_result_rows": 0,
+    "daily_trial_rows_merged": 0,
     "daily_work_rows_merged": 0,
     "daily_run_date": "2026-11-29",
     "daily_run_mode": "after-race",
@@ -64,8 +64,8 @@
   "fileStats": [
     {
       "name": "meta.json",
-      "bytes": 3266,
-      "mtime": "2026-11-29T11:35:32.678Z"
+      "bytes": 3262,
+      "mtime": "2026-11-29T15:35:10.758Z"
     },
     {
       "name": "horse_form.json",
@@ -123,5 +123,5 @@
       "mtime": "2026-11-29T07:55:35.336Z"
     }
   ],
-  "packBytes": 10499682
+  "packBytes": 10499678
 }
