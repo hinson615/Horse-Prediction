@@ -1,17 +1,17 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-02T19:31:43",
-  "lastDailyUpdate": "2026-12-02T19:31:43",
-  "lastAfterRaceUpdate": "2026-12-02T19:31:43",
+  "updatedAt": "2026-12-02T23:30:28",
+  "lastDailyUpdate": "2026-12-02T23:30:28",
+  "lastAfterRaceUpdate": "2026-12-02T23:30:28",
   "sources": {
-    "jockey_trainer_combo": 28,
-    "season_local_rows": 21475,
+    "jockey_trainer_combo": 30,
+    "season_local_rows": 21487,
     "horses": 2115,
     "trials_horses": 3334,
     "work_horses": 1502,
     "season_date_range": [
       "2024-09-08",
-      "2026-11-29"
+      "2026-12-02"
     ],
     "share_import": {
       "season": "HKJC_賽季資料庫_20261021.xlsx",
@@ -28,8 +28,8 @@
     },
     "sectional_races": 1734,
     "sectional_through": "2026-11-25",
-    "daily_new_result_rows": 0,
-    "daily_trial_rows_merged": 33,
+    "daily_new_result_rows": 12,
+    "daily_trial_rows_merged": 0,
     "daily_work_rows_merged": 0,
     "daily_run_date": "2026-12-02",
     "daily_run_mode": "after-race",
@@ -65,12 +65,12 @@
     {
       "name": "meta.json",
       "bytes": 3266,
-      "mtime": "2026-12-02T11:31:43.901Z"
+      "mtime": "2026-12-02T15:30:28.216Z"
     },
     {
       "name": "horse_form.json",
-      "bytes": 2834602,
-      "mtime": "2026-12-02T11:31:43.853Z"
+      "bytes": 2835059,
+      "mtime": "2026-12-02T15:30:28.208Z"
     },
     {
       "name": "trial_recent.json",
@@ -89,18 +89,18 @@
     },
     {
       "name": "combo_stats.json",
-      "bytes": 34022,
-      "mtime": "2026-12-02T11:31:43.873Z"
+      "bytes": 34354,
+      "mtime": "2026-12-02T15:30:28.216Z"
     },
     {
       "name": "jockey_stats.json",
-      "bytes": 2621,
-      "mtime": "2026-12-02T11:31:43.865Z"
+      "bytes": 2784,
+      "mtime": "2026-12-02T15:30:28.216Z"
     },
     {
       "name": "trainer_stats.json",
-      "bytes": 2709,
-      "mtime": "2026-12-02T11:31:43.865Z"
+      "bytes": 2719,
+      "mtime": "2026-12-02T15:30:28.216Z"
     },
     {
       "name": "sectional_times.json",
@@ -123,5 +123,5 @@
       "mtime": "2026-11-29T07:55:35.336Z"
     }
   ],
-  "packBytes": 10501168
+  "packBytes": 10502130
 }
