@@ -1,14 +1,14 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-02T23:30:28",
-  "lastDailyUpdate": "2026-12-02T23:30:28",
-  "lastAfterRaceUpdate": "2026-12-02T23:30:28",
+  "updatedAt": "2026-12-03T12:27:24+08:00",
+  "lastDailyUpdate": "2026-12-03T12:27:24+08:00",
+  "lastAfterRaceUpdate": "2026-12-03T12:27:24+08:00",
   "sources": {
     "jockey_trainer_combo": 30,
-    "season_local_rows": 21487,
-    "horses": 2115,
+    "season_local_rows": 24106,
+    "horses": 2125,
     "trials_horses": 3334,
-    "work_horses": 1502,
+    "work_horses": 1510,
     "season_date_range": [
       "2024-09-08",
       "2026-12-02"
@@ -26,25 +26,25 @@
       "race_comments": "race_comments.parquet→race_comments.json",
       "race_reports": "race_reports.parquet→race_reports.json"
     },
-    "sectional_races": 1734,
-    "sectional_through": "2026-11-25",
+    "sectional_races": 1957,
+    "sectional_through": "2026-12-02",
     "daily_new_result_rows": 12,
     "daily_trial_rows_merged": 0,
     "daily_work_rows_merged": 0,
     "daily_run_date": "2026-12-02",
-    "daily_run_mode": "after-race",
+    "daily_run_mode": "parquet-rebuild",
     "last_after_race_date": "2026-12-02",
     "last_after_race_venues": [
       "跑馬地"
     ],
-    "meeting_going_through": "2026-11-25",
-    "meeting_going_latest": "2026-11-29",
-    "race_comments_through": "2026-11-25",
-    "race_comments_rows": 2049,
-    "race_reports_through": "2026-11-25",
-    "race_reports_rows": 2221,
+    "meeting_going_through": "2026-12-02",
+    "meeting_going_latest": "2026-12-06",
+    "race_comments_through": "2026-12-02",
+    "race_comments_rows": 2300,
+    "race_reports_through": "2026-12-02",
+    "race_reports_rows": 24509,
     "rebuild_from": "horse-prediction-v1/data/parquet",
-    "rebuild_through": "2026-11-25"
+    "rebuild_through": "2026-12-02"
   },
   "modelLabel": "Horse Prediction V1.2 JSON（有檔）／TS 近似（無檔）",
   "files": [
@@ -64,64 +64,64 @@
   "fileStats": [
     {
       "name": "meta.json",
-      "bytes": 3266,
-      "mtime": "2026-12-02T15:30:28.216Z"
+      "bytes": 3296,
+      "mtime": "2026-12-03T04:27:24.269Z"
     },
     {
       "name": "horse_form.json",
-      "bytes": 2835059,
-      "mtime": "2026-12-02T15:30:28.208Z"
+      "bytes": 2964992,
+      "mtime": "2026-12-03T04:26:54.393Z"
     },
     {
       "name": "trial_recent.json",
-      "bytes": 1846978,
-      "mtime": "2026-12-02T11:31:43.897Z"
+      "bytes": 1862517,
+      "mtime": "2026-12-03T04:26:55.797Z"
     },
     {
       "name": "work_recent.json",
-      "bytes": 1155747,
-      "mtime": "2026-11-29T07:55:32.628Z"
+      "bytes": 1285549,
+      "mtime": "2026-12-03T04:27:23.061Z"
     },
     {
       "name": "barrier_bias.json",
-      "bytes": 1369,
-      "mtime": "2026-11-29T07:55:37.264Z"
+      "bytes": 1373,
+      "mtime": "2026-12-03T04:26:54.409Z"
     },
     {
       "name": "combo_stats.json",
-      "bytes": 34354,
-      "mtime": "2026-12-02T15:30:28.216Z"
+      "bytes": 32228,
+      "mtime": "2026-12-03T04:26:54.549Z"
     },
     {
       "name": "jockey_stats.json",
-      "bytes": 2784,
-      "mtime": "2026-12-02T15:30:28.216Z"
+      "bytes": 2878,
+      "mtime": "2026-12-03T04:26:54.549Z"
     },
     {
       "name": "trainer_stats.json",
       "bytes": 2719,
-      "mtime": "2026-12-02T15:30:28.216Z"
+      "mtime": "2026-12-03T04:26:54.549Z"
     },
     {
       "name": "sectional_times.json",
-      "bytes": 2952942,
-      "mtime": "2026-11-29T07:55:31.200Z"
+      "bytes": 3227404,
+      "mtime": "2026-12-03T04:26:53.185Z"
     },
     {
       "name": "meeting_going.json",
-      "bytes": 752939,
-      "mtime": "2026-11-29T07:55:34.288Z"
+      "bytes": 757030,
+      "mtime": "2026-12-03T04:27:23.213Z"
     },
     {
       "name": "race_comments.json",
-      "bytes": 328404,
-      "mtime": "2026-11-29T07:55:35.336Z"
+      "bytes": 353806,
+      "mtime": "2026-12-03T04:27:23.301Z"
     },
     {
       "name": "race_reports.json",
-      "bytes": 585569,
-      "mtime": "2026-11-29T07:55:35.336Z"
+      "bytes": 6191585,
+      "mtime": "2026-12-03T04:27:24.237Z"
     }
   ],
-  "packBytes": 10502130
+  "packBytes": 16685377
 }
