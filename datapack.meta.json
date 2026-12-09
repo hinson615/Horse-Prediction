@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-09T20:13:19",
-  "lastDailyUpdate": "2026-12-09T20:13:19",
-  "lastAfterRaceUpdate": "2026-12-09T20:13:19",
+  "updatedAt": "2026-12-09T23:29:46",
+  "lastDailyUpdate": "2026-12-09T23:29:46",
+  "lastAfterRaceUpdate": "2026-12-09T23:29:46",
   "sources": {
-    "jockey_trainer_combo": 33,
-    "season_local_rows": 24286,
+    "jockey_trainer_combo": 37,
+    "season_local_rows": 24347,
     "horses": 2137,
     "trials_horses": 3349,
     "work_horses": 1510,
@@ -28,7 +28,7 @@
     },
     "sectional_races": 1957,
     "sectional_through": "2026-12-02",
-    "daily_new_result_rows": 0,
+    "daily_new_result_rows": 61,
     "daily_trial_rows_merged": 0,
     "daily_work_rows_merged": 0,
     "daily_run_date": "2026-12-09",
@@ -64,64 +64,64 @@
   "fileStats": [
     {
       "name": "meta.json",
-      "bytes": 3266,
-      "mtime": "2026-12-09T12:13:19.245Z"
+      "bytes": 3267,
+      "mtime": "2026-12-09T15:29:46.457Z"
     },
     {
       "name": "horse_form.json",
-      "bytes": 2977011,
-      "mtime": "2026-12-09T12:03:41.318Z"
+      "bytes": 2978380,
+      "mtime": "2026-12-09T15:29:46.449Z"
     },
     {
       "name": "trial_recent.json",
       "bytes": 1874824,
-      "mtime": "2026-12-09T11:38:12.098Z"
+      "mtime": "2026-12-09T13:54:15.836Z"
     },
     {
       "name": "work_recent.json",
       "bytes": 1285549,
-      "mtime": "2026-12-03T04:27:23.061Z"
+      "mtime": "2026-12-09T13:54:10.468Z"
     },
     {
       "name": "barrier_bias.json",
       "bytes": 1373,
-      "mtime": "2026-12-03T04:26:54.409Z"
+      "mtime": "2026-12-09T13:54:05.268Z"
     },
     {
       "name": "combo_stats.json",
-      "bytes": 36062,
-      "mtime": "2026-12-09T12:03:41.330Z"
+      "bytes": 39965,
+      "mtime": "2026-12-09T15:29:46.457Z"
     },
     {
       "name": "jockey_stats.json",
-      "bytes": 3060,
-      "mtime": "2026-12-09T12:03:41.330Z"
+      "bytes": 3395,
+      "mtime": "2026-12-09T15:29:46.453Z"
     },
     {
       "name": "trainer_stats.json",
-      "bytes": 2731,
-      "mtime": "2026-12-09T12:03:41.330Z"
+      "bytes": 2723,
+      "mtime": "2026-12-09T15:29:46.453Z"
     },
     {
       "name": "sectional_times.json",
       "bytes": 3227404,
-      "mtime": "2026-12-03T04:26:53.185Z"
+      "mtime": "2026-12-09T13:54:04.756Z"
     },
     {
       "name": "meeting_going.json",
       "bytes": 757030,
-      "mtime": "2026-12-03T04:27:23.213Z"
+      "mtime": "2026-12-09T13:54:10.948Z"
     },
     {
       "name": "race_comments.json",
       "bytes": 353806,
-      "mtime": "2026-12-03T04:27:23.301Z"
+      "mtime": "2026-12-09T13:54:12.124Z"
     },
     {
       "name": "race_reports.json",
       "bytes": 6191585,
-      "mtime": "2026-12-03T04:27:24.237Z"
+      "mtime": "2026-12-09T13:54:16.888Z"
     }
   ],
-  "packBytes": 16713701
+  "packBytes": 16719301
 }
