@@ -1,12 +1,12 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-23T19:29:12",
-  "lastDailyUpdate": "2026-12-23T19:29:12",
-  "lastAfterRaceUpdate": "2026-12-23T19:29:12",
+  "updatedAt": "2026-12-23T23:39:00",
+  "lastDailyUpdate": "2026-12-23T23:39:00",
+  "lastAfterRaceUpdate": "2026-12-23T23:39:00",
   "sources": {
     "jockey_trainer_combo": 46,
-    "season_local_rows": 24758,
-    "horses": 2187,
+    "season_local_rows": 24830,
+    "horses": 2192,
     "trials_horses": 3384,
     "work_horses": 1510,
     "season_date_range": [
@@ -28,8 +28,8 @@
     },
     "sectional_races": 1957,
     "sectional_through": "2026-12-02",
-    "daily_new_result_rows": 24,
-    "daily_trial_rows_merged": 133,
+    "daily_new_result_rows": 72,
+    "daily_trial_rows_merged": 0,
     "daily_work_rows_merged": 0,
     "daily_run_date": "2026-12-23",
     "daily_run_mode": "after-race",
@@ -64,13 +64,13 @@
   "fileStats": [
     {
       "name": "meta.json",
-      "bytes": 3269,
-      "mtime": "2026-12-23T11:29:12.573Z"
+      "bytes": 3267,
+      "mtime": "2026-12-23T15:39:00.835Z"
     },
     {
       "name": "horse_form.json",
-      "bytes": 3022540,
-      "mtime": "2026-12-23T11:29:12.537Z"
+      "bytes": 3028322,
+      "mtime": "2026-12-23T15:39:00.823Z"
     },
     {
       "name": "trial_recent.json",
@@ -89,18 +89,18 @@
     },
     {
       "name": "combo_stats.json",
-      "bytes": 49139,
-      "mtime": "2026-12-23T11:29:12.549Z"
+      "bytes": 50072,
+      "mtime": "2026-12-23T15:39:00.835Z"
     },
     {
       "name": "jockey_stats.json",
-      "bytes": 4137,
-      "mtime": "2026-12-23T11:29:12.549Z"
+      "bytes": 4135,
+      "mtime": "2026-12-23T15:39:00.831Z"
     },
     {
       "name": "trainer_stats.json",
-      "bytes": 4824,
-      "mtime": "2026-12-23T11:29:12.549Z"
+      "bytes": 4818,
+      "mtime": "2026-12-23T15:39:00.835Z"
     },
     {
       "name": "sectional_times.json",
@@ -123,5 +123,5 @@
       "mtime": "2026-12-19T23:42:40.152Z"
     }
   ],
-  "packBytes": 16795502
+  "packBytes": 16802207
 }
