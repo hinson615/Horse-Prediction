@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-26T19:32:34",
-  "lastDailyUpdate": "2026-12-26T19:32:34",
-  "lastAfterRaceUpdate": "2026-12-26T19:32:34",
+  "updatedAt": "2026-12-26T23:31:17",
+  "lastDailyUpdate": "2026-12-26T23:31:17",
+  "lastAfterRaceUpdate": "2026-12-26T23:31:17",
   "sources": {
     "jockey_trainer_combo": 46,
     "season_local_rows": 24988,
@@ -65,7 +65,7 @@
     {
       "name": "meta.json",
       "bytes": 3263,
-      "mtime": "2026-12-26T11:32:34.843Z"
+      "mtime": "2026-12-26T15:31:17.325Z"
     },
     {
       "name": "horse_form.json",
