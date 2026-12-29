@@ -1,17 +1,17 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-26T23:31:17",
-  "lastDailyUpdate": "2026-12-26T23:31:17",
-  "lastAfterRaceUpdate": "2026-12-26T23:31:17",
+  "updatedAt": "2026-12-29T19:33:39",
+  "lastDailyUpdate": "2026-12-29T19:33:39",
+  "lastAfterRaceUpdate": "2026-12-29T19:33:39",
   "sources": {
     "jockey_trainer_combo": 46,
-    "season_local_rows": 24988,
+    "season_local_rows": 25012,
     "horses": 2211,
     "trials_horses": 3386,
     "work_horses": 1510,
     "season_date_range": [
       "2024-09-08",
-      "2026-12-26"
+      "2026-12-29"
     ],
     "share_import": {
       "season": "HKJC_賽季資料庫_20261021.xlsx",
@@ -28,14 +28,14 @@
     },
     "sectional_races": 1957,
     "sectional_through": "2026-12-02",
-    "daily_new_result_rows": 0,
+    "daily_new_result_rows": 24,
     "daily_trial_rows_merged": 0,
     "daily_work_rows_merged": 0,
-    "daily_run_date": "2026-12-26",
+    "daily_run_date": "2026-12-29",
     "daily_run_mode": "after-race",
-    "last_after_race_date": "2026-12-26",
+    "last_after_race_date": "2026-12-29",
     "last_after_race_venues": [
-      "沙田"
+      "跑馬地"
     ],
     "meeting_going_through": "2026-12-02",
     "meeting_going_latest": "2026-12-06",
@@ -64,13 +64,13 @@
   "fileStats": [
     {
       "name": "meta.json",
-      "bytes": 3263,
-      "mtime": "2026-12-26T15:31:17.325Z"
+      "bytes": 3267,
+      "mtime": "2026-12-29T11:33:39.087Z"
     },
     {
       "name": "horse_form.json",
-      "bytes": 3043195,
-      "mtime": "2026-12-26T10:36:30.196Z"
+      "bytes": 3043377,
+      "mtime": "2026-12-29T11:33:39.079Z"
     },
     {
       "name": "trial_recent.json",
@@ -89,18 +89,18 @@
     },
     {
       "name": "combo_stats.json",
-      "bytes": 52008,
-      "mtime": "2026-12-26T10:36:30.200Z"
+      "bytes": 52022,
+      "mtime": "2026-12-29T11:33:39.087Z"
     },
     {
       "name": "jockey_stats.json",
-      "bytes": 4145,
-      "mtime": "2026-12-26T10:36:30.200Z"
+      "bytes": 4144,
+      "mtime": "2026-12-29T11:33:39.087Z"
     },
     {
       "name": "trainer_stats.json",
-      "bytes": 4821,
-      "mtime": "2026-12-26T10:36:30.200Z"
+      "bytes": 4826,
+      "mtime": "2026-12-29T11:33:39.087Z"
     },
     {
       "name": "sectional_times.json",
@@ -123,5 +123,5 @@
       "mtime": "2026-12-19T23:42:40.152Z"
     }
   ],
-  "packBytes": 16820002
+  "packBytes": 16820206
 }
