@@ -1,12 +1,12 @@
 {
   "ok": true,
-  "updatedAt": "2026-12-29T19:33:39",
-  "lastDailyUpdate": "2026-12-29T19:33:39",
-  "lastAfterRaceUpdate": "2026-12-29T19:33:39",
+  "updatedAt": "2026-12-29T23:37:32",
+  "lastDailyUpdate": "2026-12-29T23:37:32",
+  "lastAfterRaceUpdate": "2026-12-29T23:37:32",
   "sources": {
     "jockey_trainer_combo": 46,
-    "season_local_rows": 25012,
-    "horses": 2211,
+    "season_local_rows": 25096,
+    "horses": 2215,
     "trials_horses": 3386,
     "work_horses": 1510,
     "season_date_range": [
@@ -28,7 +28,7 @@
     },
     "sectional_races": 1957,
     "sectional_through": "2026-12-02",
-    "daily_new_result_rows": 24,
+    "daily_new_result_rows": 84,
     "daily_trial_rows_merged": 0,
     "daily_work_rows_merged": 0,
     "daily_run_date": "2026-12-29",
@@ -65,12 +65,12 @@
     {
       "name": "meta.json",
       "bytes": 3267,
-      "mtime": "2026-12-29T11:33:39.087Z"
+      "mtime": "2026-12-29T15:37:32.225Z"
     },
     {
       "name": "horse_form.json",
-      "bytes": 3043377,
-      "mtime": "2026-12-29T11:33:39.079Z"
+      "bytes": 3049012,
+      "mtime": "2026-12-29T15:37:32.161Z"
     },
     {
       "name": "trial_recent.json",
@@ -89,18 +89,18 @@
     },
     {
       "name": "combo_stats.json",
-      "bytes": 52022,
-      "mtime": "2026-12-29T11:33:39.087Z"
+      "bytes": 53378,
+      "mtime": "2026-12-29T15:37:32.225Z"
     },
     {
       "name": "jockey_stats.json",
-      "bytes": 4144,
-      "mtime": "2026-12-29T11:33:39.087Z"
+      "bytes": 4147,
+      "mtime": "2026-12-29T15:37:32.221Z"
     },
     {
       "name": "trainer_stats.json",
-      "bytes": 4826,
-      "mtime": "2026-12-29T11:33:39.087Z"
+      "bytes": 4825,
+      "mtime": "2026-12-29T15:37:32.221Z"
     },
     {
       "name": "sectional_times.json",
@@ -123,5 +123,5 @@
       "mtime": "2026-12-19T23:42:40.152Z"
     }
   ],
-  "packBytes": 16820206
+  "packBytes": 16827199
 }
